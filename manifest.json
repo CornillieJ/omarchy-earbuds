@@ -4,12 +4,14 @@
   "name": "Earbuds",
   "version": "1.0.0",
   "author": "jeffrey",
-  "description": "One bar icon for AirPods and OnePlus Buds: shows the omapods or OnePlus Experience panel for whichever pair is connected",
+  "description": "AirPods and OnePlus Buds in one place: a bar panel for whichever pair is connected, and a SUPER+P overlay to connect or disconnect either",
   "kinds": [
-    "bar-widget"
+    "bar-widget",
+    "overlay"
   ],
   "entryPoints": {
-    "barWidget": "BarWidget.qml"
+    "barWidget": "BarWidget.qml",
+    "overlay": "Connect.qml"
   },
   "barWidget": {
     "displayName": "Earbuds",
@@ -44,5 +46,6 @@
         "defaultValue": ""
       }
     ]
-  }
+  },
+  "keepLoaded": true
 }
