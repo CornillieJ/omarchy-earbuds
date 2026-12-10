@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jeffrey.earbuds",
+  "name": "Earbuds",
+  "version": "1.0.0",
+  "author": "jeffrey",
+  "description": "One bar icon for AirPods and OnePlus Buds: shows the omapods or OnePlus Experience panel for whichever pair is connected",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Earbuds",
+    "description": "AirPods or OnePlus Buds panel, picked by which pair is connected",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "hideWhenDisconnected": false,
+      "showBatteryInBar": true,
+      "podsCtlPath": "",
+      "oneplusCtlPath": ""
+    },
+    "schema": [
+      {
+        "key": "hideWhenDisconnected",
+        "type": "boolean",
+        "label": "Hide the icon when no earbuds are connected",
+        "defaultValue": false
+      },
+      {
+        "key": "showBatteryInBar",
+        "type": "boolean",
+        "label": "Show the OnePlus Buds battery next to the icon",
+        "defaultValue": true
+      },
+      {
+        "key": "podsCtlPath",
+        "type": "path",
+        "label": "Path to librepods-ctl",
+        "description": "Leave empty to find librepods-ctl on PATH.",
+        "defaultValue": ""
+      },
+      {
+        "key": "oneplusCtlPath",
+        "type": "path",
+        "label": "Path to oneplus-experience-ctl",
+        "description": "Leave empty to find oneplus-experience-ctl on PATH.",
+        "defaultValue": ""
+      }
+    ]
+  }
+}
