@@ -5,8 +5,12 @@
   "version": "1.0.0",
   "author": "jeffrey",
   "description": "One bar icon for AirPods and OnePlus Buds: shows the omapods or OnePlus Experience panel for whichever pair is connected",
-  "kinds": ["bar-widget"],
-  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
   "barWidget": {
     "displayName": "Earbuds",
     "description": "AirPods or OnePlus Buds panel, picked by which pair is connected",
@@ -15,7 +19,6 @@
     "defaultSection": "right",
     "defaults": {
       "hideWhenDisconnected": false,
-      "showBatteryInBar": true,
       "podsCtlPath": "",
       "oneplusCtlPath": ""
     },
@@ -25,12 +28,6 @@
         "type": "boolean",
         "label": "Hide the icon when no earbuds are connected",
         "defaultValue": false
-      },
-      {
-        "key": "showBatteryInBar",
-        "type": "boolean",
-        "label": "Show the OnePlus Buds battery next to the icon",
-        "defaultValue": true
       },
       {
         "key": "podsCtlPath",
